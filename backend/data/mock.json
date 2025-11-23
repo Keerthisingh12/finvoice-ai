@@ -1,0 +1,175 @@
+{
+  "users": {
+    "keerthi": {
+      "accountNumber": "1234567890",
+      "password": "pass123",
+      "balance": 14500,
+      "transactions": [
+        {
+          "date": "2025-11-23",
+          "desc": "Transfer to Mom",
+          "amount": -500
+        },
+        {
+          "date": "2025-11-23",
+          "desc": "Salary Credited",
+          "amount": 50000
+        },
+        {
+          "date": "2025-11-22",
+          "desc": "Transfer to Rohan",
+          "amount": -500
+        },
+        {
+          "date": "2025-11-20",
+          "desc": "Shopping",
+          "amount": -2500
+        },
+        {
+          "date": "2025-11-18",
+          "desc": "Bill Payment",
+          "amount": -1200
+        },
+        {
+          "date": "2025-11-15",
+          "desc": "Transfer to Rahul",
+          "amount": -800
+        }
+      ],
+      "loan": {
+        "type": "Personal Loan",
+        "interestRate": 12,
+        "dueAmount": 25000
+      },
+      "pin": "1234"
+    },
+    "riya": {
+      "accountNumber": "9876543210",
+      "password": "riya@123",
+      "balance": 5550,
+      "transactions": [
+        {
+          "date": "2025-11-23",
+          "desc": "Transfer to Rohit",
+          "amount": -20
+        },
+        {
+          "date": "2025-11-23",
+          "desc": "Transfer to Raju",
+          "amount": -30
+        },
+        {
+          "date": "2025-11-23",
+          "desc": "Transfer to Mummy",
+          "amount": -800
+        },
+        {
+          "date": "2025-11-23",
+          "desc": "Transfer to Mummy",
+          "amount": -500
+        },
+        {
+          "date": "2025-11-23",
+          "desc": "Transfer to Mummy",
+          "amount": -500
+        },
+        {
+          "date": "2025-11-23",
+          "desc": "Transfer to Mum",
+          "amount": -500
+        },
+        {
+          "date": "2025-11-23",
+          "desc": "Transfer to Ram",
+          "amount": -600
+        },
+        {
+          "date": "2025-11-22",
+          "desc": "Freelance Payment",
+          "amount": 15000
+        },
+        {
+          "date": "2025-11-21",
+          "desc": "Rent Payment",
+          "amount": -5000
+        },
+        {
+          "date": "2025-11-18",
+          "desc": "Groceries",
+          "amount": -1500
+        }
+      ],
+      "loan": {
+        "type": "Home Loan",
+        "interestRate": 8.5,
+        "dueAmount": 450000
+      },
+      "pin": "5678"
+    },
+    "arun": {
+      "accountNumber": "5555666677",
+      "password": "arun@123",
+      "balance": 12000,
+      "transactions": [
+        {
+          "date": "2025-11-23",
+          "desc": "Bonus Received",
+          "amount": 10000
+        },
+        {
+          "date": "2025-11-20",
+          "desc": "Electricity Bill",
+          "amount": -800
+        }
+      ],
+      "loan": {
+        "type": "Car Loan",
+        "interestRate": 10,
+        "dueAmount": 180000
+      },
+      "pin": "9999"
+    },
+    "kirti": {
+      "accountNumber": "3902475170",
+      "password": "kirti5",
+      "pin": "8095",
+      "balance": 12345,
+      "transactions": [],
+      "loan": {
+        "type": "Personal Loan",
+        "interestRate": 10,
+        "dueAmount": 0
+      }
+    },
+    "Ram": {
+      "accountNumber": "3902961665",
+      "password": "ram123",
+      "pin": "1290",
+      "balance": 123456,
+      "transactions": [],
+      "loan": {
+        "type": "Personal Loan",
+        "interestRate": 10,
+        "dueAmount": 0
+      }
+    },
+    "ram": {
+      "accountNumber": "2981679538",
+      "balance": 3426,
+      "password": "ram34",
+      "pin": "7823",
+      "transactions": [
+        {
+          "date": "2025-11-23",
+          "desc": "Transfer to Mom",
+          "amount": -30
+        }
+      ],
+      "loan": {
+        "type": "None",
+        "interestRate": 0,
+        "dueAmount": 0
+      }
+    }
+  }
+}
